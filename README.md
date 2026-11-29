@@ -26,27 +26,17 @@ Second-year Computer Science student at Suez Canal University (Faculty of Comput
 
 ## Bug bounty
 
-About 20 reports so far, across public platforms and private disclosures. I'm still early in this: none of my platform reports has been accepted or paid yet. Most were closed as duplicate, informative or not applicable, and a few are still open. I keep a tracker of every report and what I learned from each outcome.
+About 20 reports so far, across public platforms and private disclosures. I'm still early in this: none of my platform reports has been accepted or paid yet. Most were closed as duplicate, informative or not applicable, and a few are still open. Below is a selection of the findings I think are the most interesting, not the full list.
 
-| Target | Platform | What I tested | Outcome |
+| Target | Platform | Finding | Outcome |
 |---|---|---|---|
-| Agoda | HackerOne | CORS origin reflection with credentials on sensitive endpoints; JWT architecture review | Not accepted |
+| Lexzur | Private | Cross-tenant BOLA leaking JWTs between tenants (write-up on [Medium](https://medium.com/@abdelrhmansleem998)); CSRF + IDOR on user edit; anonymous Confluence REST API | Reported |
+| Dameg | Private | Public `.git` directory on an admin subdomain allowing a full source dump, plus exposed Laravel logs | Reported, fixed |
+| Khatwetk | Private | CORS wildcard with credentials, publicly readable S3 bucket, DOM open redirect, JWT in localStorage | Reported |
+| Syfe | HackerOne | WAF bypass through an exposed origin IP with Laravel debug mode enabled; referral endpoint IDOR | Informative / Duplicate |
 | Vodafone Egypt | HackerOne | OAuth authorization code leaking to a third-party domain through the `x-dtreferer` header | Informative (PKCE limits the impact) |
-| Arc | HackerOne | Signer and RPC behaviour, reproduced with local test harnesses | Informative / Duplicate |
-| Syfe | HackerOne | Origin IP exposure with Laravel debug mode enabled; referral endpoint IDOR; related SelfWealth recon | Informative / Duplicate / N/A |
-| McGraw-Hill | HackerOne VDP | Content disclosure through AEM Sling selectors | Informative |
-| Whatnot | HackerOne | GraphQL user enumeration | Duplicate |
-| Zapier | HackerOne | 2FA-related issue | Waiting for a response |
-| Netflix | Bugcrowd | Open-source Atlas components | In triage |
-| Auth0 by Okta | Bugcrowd | Authentication-related issue | Duplicate |
-| Just Eat Takeaway | Bugcrowd | XSS sanitizer bypass in the SSR fallback of a cookie-banner component | Not accepted |
-| OpenAI | Bugcrowd | Rate-limit bypass | Not applicable |
-| Lexzur | Private | Cross-tenant BOLA leaking JWTs, CSRF + IDOR on user edit, anonymous Confluence REST API, unauthenticated Swagger UI | Reported |
-| Khatwetk | Private | CORS wildcard with credentials, public S3 bucket, DOM open redirect, JWT in localStorage | Reported |
-| Dameg | Private | Public `.git` directory and Laravel logs on an admin subdomain | Reported, fixed |
+| Agoda | HackerOne | CORS origin reflection with credentials on sensitive endpoints (card deletion, name change) | Not accepted |
 | FCI, Suez Canal University | Private | Review of the faculty platform together with a teaching assistant | Reported, closed |
-
-Other programs I have done recon and scoping on: Abercrombie, Aquanow, ClickUp, eToro, Expensify, REI, Semtech, Survicate, TRON DAO, Box. I also work on a few ongoing private programs, which I don't list.
 
 ## Reverse engineering and mobile (basics)
 
