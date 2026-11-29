@@ -37,6 +37,13 @@ About 20 reports so far, across public platforms and private disclosures. I'm st
 | Vodafone Egypt | HackerOne | OAuth authorization code leaking to a third-party domain through the `x-dtreferer` header | Informative (PKCE limits the impact) |
 | Agoda | HackerOne | CORS origin reflection with credentials on sensitive endpoints (card deletion, name change) | Not accepted |
 | FCI, Suez Canal University | Private | Review of the faculty platform together with a teaching assistant | Reported, closed |
+| Okta (Auth0) | Bugcrowd  | auth0-spa-js: user-switch cache clearing misses the refresh-token worker, exposing the previous user's access tokens | Duplicate |
+| Zapier       | HackerOne | 2FA bypass via session non-rotation (pre-auth session upgraded after 2FA); password reset token not invalidated after in-session password change (both found with a friend) | Waiting response / Duplicate |
+| Arc          | HackerOne | Unauthenticated plaintext signing oracle exposing the validator Ed25519 key; integer overflow panic in sync height validation | Duplicate / Informative |
+| Netflix      | HackerOne | Unescaped tag serialization in atlas-postgres CopyBuffer; silent stream takeover in atlas-lwcapi | Informative |
+| Whatnot      | HackerOne | Unauthenticated mass user enumeration via the GraphQL API | Duplicate |
+| McGraw Hill  | HackerOne | Unauthenticated AEM repository metadata disclosure via Sling selector chaining | Informative |
+| OpenAI       | Bugcrowd  | Rate-limit bypass through the suggested follow-up flow | Not applicable |
 
 ## Reverse engineering and mobile (basics)
 
