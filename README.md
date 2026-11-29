@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Abdelrhman Silem</h1>
-<p align="center"><strong>Security researcher &amp; bug bounty hunter</strong><br />Web · API · Android reverse engineering · AI-assisted tooling</p>
+<p align="center"><strong>Web &amp; API security researcher · Bug bounty hunter</strong><br />Computer Science student · Egypt</p>
 
 <p align="center">
   <a href="https://abdelrhmansalim.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-virusboda-2ea44f?style=flat-square" /></a>
@@ -22,79 +22,76 @@
 
 ## About
 
-Independent bug bounty hunter and security researcher (handle: **virusboda** on HackerOne and Bugcrowd), currently a Computer Science student at Suez Canal University, Faculty of Computers and Information. Background in competitive programming (ICPC) and web application penetration testing. I test web apps and APIs, reverse engineer shipped Android and native binaries, and build AI-assisted tooling for the boring half of the work.
+Second-year Computer Science student at Suez Canal University (Faculty of Computers and Information), with a background in competitive programming (ICPC). I focus on offensive web and API security: mapping the attack surface, reading JavaScript, and testing authentication, authorization and business logic by hand. I hunt on HackerOne and Bugcrowd as **virusboda**, and I also build tooling that uses AI agents for the repetitive parts of recon and triage.
 
-**Live portfolio:** https://abdelrhmansalim.vercel.app
+## Bug bounty
 
-## Bug bounty targets
+About 20 reports so far, across public platforms and private disclosures. I'm still at the start of this: none of my platform reports has been accepted or paid yet. Most were closed as duplicate, informative or not applicable, and a few are still open. I keep a tracker of every report and what I learned from each outcome.
 
-| Program | Platform | Work |
-|---|---|---|
-| Agoda | HackerOne | CORS origin reflection with credentials on sensitive endpoints (card deletion, name change); two-tier JWT architecture review |
-| Vodafone Egypt | HackerOne | OAuth authorization code leaked to a third-party domain via the `x-dtreferer` header |
-| Arc | HackerOne | Consensus signer without anti-equivocation state, unauthenticated CL admin RPC, pending-state blocklist gaps — proven with local harnesses (6/6, 12/12) |
-| Syfe | HackerOne | WAF bypass via exposed origin IP with Laravel debug mode live in production; referral IDOR leaking user PII |
-| Just Eat Takeaway | Bugcrowd | XSS sanitizer bypass in the SSR fallback path of the PIE cookie-banner component |
-| McGraw-Hill | HackerOne VDP | Unauthenticated AEM JCR content disclosure via a `.xml` selector on a staging host |
-| Lexzur | Private | Cross-tenant BOLA leaking JWTs, CSRF + IDOR on user edit, anonymous Confluence REST exposure, unauthenticated Swagger on the Lexa AI API |
-| Khatwetk | Private | CORS wildcard with credentials, publicly readable S3 bucket, DOM open redirect, JWT in localStorage, payment endpoint findings |
-| FCI | Private | Unauthenticated API exposing instructor PII |
+| Target | Platform | What I tested | Outcome |
+|---|---|---|---|
+| Agoda | HackerOne | CORS origin reflection with credentials on sensitive endpoints; JWT architecture review | Not accepted |
+| Vodafone Egypt | HackerOne | OAuth authorization code leaking to a third-party domain through the `x-dtreferer` header | Informative (PKCE limits the impact) |
+| Arc | HackerOne | Signer and RPC behaviour, reproduced with local test harnesses | Informative / Duplicate |
+| Syfe | HackerOne | Origin IP exposure with Laravel debug mode enabled; referral endpoint IDOR | Informative / Duplicate / N/A |
+| McGraw-Hill | HackerOne VDP | Content disclosure through AEM Sling selectors | Informative |
+| Whatnot | HackerOne | GraphQL user enumeration | Duplicate |
+| Just Eat Takeaway | Bugcrowd | XSS sanitizer bypass in the SSR fallback of a cookie-banner component | Not accepted |
+| OpenAI | Bugcrowd | Rate-limit bypass | Not applicable |
+| Lexzur | Private | Cross-tenant BOLA leaking JWTs, CSRF + IDOR on user edit, anonymous Confluence REST API, unauthenticated Swagger UI | Reported |
+| Khatwetk | Private | CORS wildcard with credentials, public S3 bucket, DOM open redirect, JWT in localStorage | Reported |
+| Dameg | Private | Public `.git` directory and Laravel logs on an admin subdomain | Reported, fixed |
+| FCI, Suez Canal University | Private | Review of the faculty platform together with a teaching assistant | Reported, closed |
 
-Other programs and platforms: Aiven, Auth0 by Okta, Mattermost, Netflix, Epic Games, Vercel, Box, Coupang, Expensify, Nebius, Zapier, Whatnot.
+## Reverse engineering and mobile (basics)
 
-## Reverse engineering
+- Android APK static analysis with JADX and apktool: manifest review, reading decompiled code, looking for hardcoded endpoints and secrets.
+- Learning Frida and Ghidra. Solved two Hack The Box CTF challenges (one web/XXE, one reversing).
 
-Android-first, native where the answer lives there.
+## AI and automation
 
-- **APK analysis** — jadx and apktool on a production game client: 10,385 classes, 6,721 DEX files and 10,859 resources mapped, then swept for credentials and internal endpoints.
-- **Native binaries** — Ghidra headless analysis and decompilation on a 493 MB Unreal `libUnreal.so`, symbol and property sweeps for engine configuration material.
-- **Runtime instrumentation** — Frida on a physical device to dump live configuration and observe API traffic when static analysis dead-ends.
-- **Signing and provenance** — APK Signing Block parsing for v2/v3 certificates so a build is proven vendor-signed before it is trusted; certificate-pinning checks against intercepted traffic.
-- **Secret triage** — 121 base64 literals decoded, leaked API keys validated with read-only oracles; a key that unlocks nothing gets dropped instead of reported.
-- **Toolchain** — adb · apktool · uber-apk-signer · jadx · Ghidra · Frida · Python.
+- AI-assisted recon, JavaScript analysis, code review and report drafting. Every candidate still has to be reproduced by hand before I call it a finding.
+- MCP integrations, including Burp Suite MCP for HTTP history analysis, and multi-agent workflows with agent skills.
+- **VirusAi.py**: Telegram security bot powered by Gemini.
+- **XSS scanner**: mitmproxy plus a Groq-hosted model to classify reflection contexts.
+- **ASM / bug bounty pipeline**: Bash-based recon and attack surface monitoring.
 
-## AI & automation
+## Learning
 
-- **AI-assisted hunting pipeline** — recon → triage → validation driven by agents, with hard gates: every candidate still needs a control-vs-attack diff and a replay before it is called a finding.
-- **VirusAi.py** — Telegram security bot powered by Gemini.
-- **AI XSS scanner** — mitmproxy interception feeding a Groq-hosted model that classifies reflected contexts.
-- **Custom MCP tooling** — jadx, Ghidra and Android-device MCP servers wired into the agent so the model drives real tooling instead of guessing.
-- **LLM application security** — prompt injection, indirect injection through documents, and agentic tool-use abuse (current research direction).
-
-## Certifications
-
-- **Google Cybersecurity Professional Certificate** — Google, via Coursera
-- **McKinsey Forward Program** — McKinsey.org
-- **CS50x — Introduction to Computer Science** — Harvard University
+| What | Status |
+|---|---|
+| PortSwigger Web Security Academy | In progress |
+| TryHackMe, Hack The Box | In progress |
+| AWS Cloud Practitioner (CLF-C02) | Studying, exam not taken |
+| Google Cybersecurity Professional Certificate | Course 1 of 9 completed, paused |
+| CS50 | Self-study, most weeks done, no certificate |
+| OSCP syllabus | Theory only, no certification |
+| Cloud security | Fundamentals |
 
 ## Skills
 
-- **Languages & scripting:** C++, Python, Java, Bash, JavaScript, HTML/CSS
-- **Security:** web application penetration testing, API testing, OSINT, reconnaissance and attack surface mapping, reporting
-- **Reverse engineering:** jadx, apktool, Ghidra, Frida, adb, APK signing/provenance, secret extraction
-- **Systems & networking:** Linux, Windows Server administration basics, networking fundamentals
-- **Web/backend:** Node.js, Express, web fundamentals
-- **Other:** Git & GitHub, databases, system analysis
+- **Web and API security:** web application pentesting, REST and GraphQL testing, authentication and session testing, access control (IDOR / BOLA, RBAC, privilege escalation), business logic, race conditions, manual validation and reporting
+- **Recon:** subdomain and URL discovery, JavaScript endpoint discovery, technology fingerprinting, OSINT
+- **Tools:** Burp Suite, Nmap, Nuclei, Subfinder, Amass, httpx, Waymore, Gospider, LinkFinder, Shodan, Censys, cURL
+- **Programming:** Python, Bash, C++, Java, C, JavaScript, HTML/CSS, SQL
+- **Systems:** Linux (Kali, Ubuntu, WSL), AWS EC2, networking basics, Windows Server administration basics
+- **Beginner level:** Node.js / Express, Active Directory, malware analysis (static and dynamic concepts and tools)
 
-## Vulnerability classes
-
-XSS, SQLi, IDOR/BOLA, XXE, SSRF, CSRF, LFI, file upload, broken access control, information disclosure, authentication flaws, API testing, business logic flaws.
+**Vulnerability classes I have worked on:** XSS (reflected, stored, DOM), SQLi, XXE, SSTI, command injection, CSRF, IDOR / BOLA, broken access control, authentication and 2FA flaws, SSRF, LFI, file upload, CORS, open redirect, information disclosure, API misconfiguration, business logic flaws.
 
 ## Projects
 
-- **Rofixa** — SaaS platform for construction finishing cost estimation and a contractor marketplace, targeting Egypt with planned expansion across the Arab world. Nine-role RBAC matrix and a completed security threat model.
-- **VirusAi.py** — Telegram security bot powered by Gemini AI.
-- **XSS scanner** — Python tool built on mitmproxy with Groq AI.
-- **ASM/bug bounty automation pipeline** — reconnaissance and attack surface monitoring pipeline.
+- **Security research workspace** (private source, public landing page: [virusai-web.vercel.app](https://virusai-web.vercel.app)): a research and pentest environment built on top of several open-source projects, including ARTEX. Go backend, Electron desktop app, Next.js web interface, PostgreSQL, integrated terminal, proxy and traffic analysis, scope enforcement, AI agents, and findings and reporting.
+- **Rofixa** ([rofixa.vercel.app](https://rofixa.vercel.app)): platform for construction finishing cost estimation and a contractor marketplace for Egypt and MENA. Frontend is deployed; the backend is still local.
+- **VirusAi.py, XSS scanner, ASM pipeline:** see AI and automation above.
 
-## Currently learning
+## Languages
 
-OSCP and CRTP paths, Active Directory offensive security (HTB Academy, GOAD lab, BloodHound, Impacket, Mimikatz), C++ systems programming for security tooling.
+Arabic (native). English: comfortable reading technical material, still improving at writing and speaking.
 
 ## Contact
 
 - Portfolio: [abdelrhmansalim.vercel.app](https://abdelrhmansalim.vercel.app)
-- GitHub: [abdelrhmansilem](https://github.com/abdelrhmansilem)
 - LinkedIn: [abdelrhman-silem](https://www.linkedin.com/in/abdelrhman-silem-61050a384/)
 - X: [@SilemAbdelrhman](https://x.com/SilemAbdelrhman)
 - Medium: [@abdelrhmansleem998](https://medium.com/@abdelrhmansleem998)
