@@ -26,22 +26,27 @@ Second-year Computer Science student at Suez Canal University (Faculty of Comput
 
 ## Bug bounty
 
-About 20 reports so far, across public platforms and private disclosures. I'm still at the start of this: none of my platform reports has been accepted or paid yet. Most were closed as duplicate, informative or not applicable, and a few are still open. I keep a tracker of every report and what I learned from each outcome.
+About 20 reports so far, across public platforms and private disclosures. I'm still early in this: none of my platform reports has been accepted or paid yet. Most were closed as duplicate, informative or not applicable, and a few are still open. I keep a tracker of every report and what I learned from each outcome.
 
 | Target | Platform | What I tested | Outcome |
 |---|---|---|---|
 | Agoda | HackerOne | CORS origin reflection with credentials on sensitive endpoints; JWT architecture review | Not accepted |
 | Vodafone Egypt | HackerOne | OAuth authorization code leaking to a third-party domain through the `x-dtreferer` header | Informative (PKCE limits the impact) |
 | Arc | HackerOne | Signer and RPC behaviour, reproduced with local test harnesses | Informative / Duplicate |
-| Syfe | HackerOne | Origin IP exposure with Laravel debug mode enabled; referral endpoint IDOR | Informative / Duplicate / N/A |
+| Syfe | HackerOne | Origin IP exposure with Laravel debug mode enabled; referral endpoint IDOR; related SelfWealth recon | Informative / Duplicate / N/A |
 | McGraw-Hill | HackerOne VDP | Content disclosure through AEM Sling selectors | Informative |
 | Whatnot | HackerOne | GraphQL user enumeration | Duplicate |
+| Zapier | HackerOne | 2FA-related issue | Waiting for a response |
+| Netflix | Bugcrowd | Open-source Atlas components | In triage |
+| Auth0 by Okta | Bugcrowd | Authentication-related issue | Duplicate |
 | Just Eat Takeaway | Bugcrowd | XSS sanitizer bypass in the SSR fallback of a cookie-banner component | Not accepted |
 | OpenAI | Bugcrowd | Rate-limit bypass | Not applicable |
 | Lexzur | Private | Cross-tenant BOLA leaking JWTs, CSRF + IDOR on user edit, anonymous Confluence REST API, unauthenticated Swagger UI | Reported |
 | Khatwetk | Private | CORS wildcard with credentials, public S3 bucket, DOM open redirect, JWT in localStorage | Reported |
 | Dameg | Private | Public `.git` directory and Laravel logs on an admin subdomain | Reported, fixed |
 | FCI, Suez Canal University | Private | Review of the faculty platform together with a teaching assistant | Reported, closed |
+
+Other programs I have done recon and scoping on: Abercrombie, Aquanow, ClickUp, eToro, Expensify, REI, Semtech, Survicate, TRON DAO, Box. I also work on a few ongoing private programs, which I don't list.
 
 ## Reverse engineering and mobile (basics)
 
@@ -52,9 +57,7 @@ About 20 reports so far, across public platforms and private disclosures. I'm st
 
 - AI-assisted recon, JavaScript analysis, code review and report drafting. Every candidate still has to be reproduced by hand before I call it a finding.
 - MCP integrations, including Burp Suite MCP for HTTP history analysis, and multi-agent workflows with agent skills.
-- **VirusAi.py**: Telegram security bot powered by Gemini.
-- **XSS scanner**: mitmproxy plus a Groq-hosted model to classify reflection contexts.
-- **ASM / bug bounty pipeline**: Bash-based recon and attack surface monitoring.
+- VirusAI (below) is where I put most of this into one tool.
 
 ## Learning
 
@@ -81,13 +84,21 @@ About 20 reports so far, across public platforms and private disclosures. I'm st
 
 ## Projects
 
-- **Security research workspace** (private source, public landing page: [virusai-web.vercel.app](https://virusai-web.vercel.app)): a research and pentest environment built on top of several open-source projects, including ARTEX. Go backend, Electron desktop app, Next.js web interface, PostgreSQL, integrated terminal, proxy and traffic analysis, scope enforcement, AI agents, and findings and reporting.
-- **Rofixa** ([rofixa.vercel.app](https://rofixa.vercel.app)): platform for construction finishing cost estimation and a contractor marketplace for Egypt and MENA. Frontend is deployed; the backend is still local.
-- **VirusAi.py, XSS scanner, ASM pipeline:** see AI and automation above.
+- **VirusAI** — an offensive-security workspace for bug bounty and pentesting, currently `v0.1.0-beta.1` (Windows installer and portable build). Source is private; the landing page is at [virusai-web.vercel.app](https://virusai-web.vercel.app). Built on top of several open-source projects, including ARTEX, and licensed AGPL-3.0.
+  - **Stack:** Go engine, Electron desktop app, Next.js web interface, embedded PostgreSQL 16 (no Docker needed)
+  - **Workspace:** code editor, multi-shell terminal (PowerShell and WSL side by side) and an instrumented browser in one window
+  - **Proxy workbench:** Burp-style intercept and repeater, with a fail-closed scope gate that blocks out-of-scope requests before any connection is made
+  - **AI agent:** reads the active terminal, editor, browser DOM and proxy flows, and runs from a bundled library of 10 skills (recon, code audit and others)
+  - **Extras:** disposable mailboxes with automatic OTP extraction, and a findings and reporting engine
+- **Rofixa** ([rofixa.vercel.app](https://rofixa.vercel.app)) — construction finishing cost estimation and contractor marketplace for Egypt and MENA. The frontend is deployed; the backend is still local.
+- **XSS scanner** — Python, mitmproxy plus a Groq-hosted model to classify reflection contexts.
+- **ASM / bug bounty pipeline** — Bash-based recon and attack surface monitoring.
 
 ## Languages
 
-Arabic (native). English: comfortable reading technical material, still improving at writing and speaking.
+- Arabic: native
+- English: comfortable reading technical material, still improving at writing and speaking
+- German: just started learning
 
 ## Contact
 
