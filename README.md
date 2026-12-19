@@ -5,8 +5,8 @@
 <h1 align="center">Abdelrhman Silem</h1>
 
 <p align="center">
-  <strong>Offensive Security · Web & API Researcher · Bug Bounty Hunter</strong><br>
-  Computer Science student · Egypt · <code>virusboda</code>
+  <strong>Offensive Security Researcher · Web & API Security · Bug Bounty Hunter</strong><br>
+  Computer Science Student · Egypt · <code>virusboda</code>
 </p>
 
 <p align="center">
@@ -29,20 +29,28 @@
 
 ## About
 
-Second-year Computer Science student at Suez Canal University (Faculty of Computers and Information) with a competitive programming background (ICPC).
+Second-year Computer Science student at Suez Canal University (Faculty of Computers and Information), with a competitive-programming background (ICPC).
 
-I work primarily on **offensive web and API security**: attack-surface mapping, JavaScript analysis, authentication & authorization testing, and business-logic flaws. I hunt on HackerOne and Bugcrowd under the handle **virusboda**, and I build tooling that uses AI agents for the repetitive parts of recon and triage.
+I focus on offensive web and API security — attack-surface mapping, JavaScript analysis, authentication/authorization testing, and business-logic flaws — and on vulnerability research in open-source packages, reported through coordinated disclosure (GitHub Security Advisories, maintainer email) and public bug bounty programs under the handle **virusboda**. I also build tooling that uses AI agents to automate the repetitive parts of recon and triage.
+
+### At a glance
+
+- **40+** vulnerability reports tracked across HackerOne, Bugcrowd, GitHub Security Advisories, and private/email disclosure
+- Multiple GitHub Security Advisories submitted — including one published and fixed (credited) and one accepted by the maintainer
+- Active hunter on HackerOne and Bugcrowd; ongoing private coordinated disclosure to open-source maintainers
 
 ---
 
 ## Security Research
 
-Public and closed findings in open-source packages.
+Public, credited findings in open-source packages.
 
 | Package | Vulnerability | Severity | Status | Links |
 |---------|---------------|----------|--------|-------|
-| [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit) <br>(via `mailparser`) | Silent truncation of non-multipart MIME parts / attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** (5.4.32 / mailparser 3.15.6)<br>GHSA published · credited | [Advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6) · [Write-up](https://medium.com/@abdelrhmansleem998/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
-| [`read-excel-file`](https://www.npmjs.com/package/read-excel-file) | Unbounded allocation via crafted row numbers in XLSX → Node.js process crash (DoS) | High | Unfixed · Closed as duplicate<br>CVE requested | [Write-up](https://medium.com/@abdelrhmansleem998/from-a-1-9-kb-xlsx-file-to-a-crashed-node-js-f6ecbf0811ff) |
+| [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit)<br>(via `mailparser`) | Silent truncation of non-multipart MIME parts/attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** (5.4.32 / mailparser 3.15.6)<br>GHSA published, credited as reporter | [Advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6) · [Write-up](https://medium.com/@abdelrhmansleem998/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
+| [`read-excel-file`](https://www.npmjs.com/package/read-excel-file) | Unbounded allocation via crafted row numbers in XLSX → Node.js process crash (DoS) | High | Closed as duplicate · CVE requested | [Write-up](https://medium.com/@abdelrhmansleem998/from-a-1-9-kb-xlsx-file-to-a-crashed-node-js-f6ecbf0811ff) |
+
+Additional reports are in progress through GitHub Security Advisories and direct maintainer disclosure; details are shared publicly only once a fix is released or the advisory is published, in line with responsible disclosure.
 
 ---
 
@@ -50,35 +58,35 @@ Public and closed findings in open-source packages.
 
 Active hunter on **HackerOne** and **Bugcrowd** (`virusboda`).
 
-Focus areas:
+**Focus areas**
 - Authentication & session management
 - Access control (IDOR / BOLA, privilege escalation)
-- Business logic
+- Business logic flaws
 - API & GraphQL misconfigurations
 - Supply-chain and open-source package research
 
-In addition to platform reports, a large portion of the work is private coordinated disclosure (email / direct to maintainers and GitHub Security Advisories). This includes issues ranging from authorization bypasses and SSRF to client-side DoS, command injection, and parser flaws across web applications and npm packages. Several reports have been accepted or resolved; the majority of current activity remains under private review.
+Beyond platform reports, a significant share of the work is private coordinated disclosure — direct to maintainers and through GitHub Security Advisories — covering authorization bypasses, SSRF, client-side DoS, command injection, and parser flaws across web applications and npm packages. Several reports have been accepted or resolved; most current activity is under private review or awaiting maintainer response.
 
 ---
 
 ## Projects
 
 **VirusAI** — Offensive-security workspace for bug bounty and pentesting  
-Currently `v0.1.0-beta.1` (Windows installer + portable). Landing page: [virusai-web.vercel.app](https://virusai-web.vercel.app)  
+Currently `v0.1.0-beta.1` (Windows installer + portable) · Landing page: [virusai-web.vercel.app](https://virusai-web.vercel.app)  
 Stack: Go engine · Electron desktop · Next.js web · embedded PostgreSQL 16  
-Features: integrated editor + multi-shell terminal + instrumented browser, Burp-style proxy workbench with fail-closed scope gate, AI agent with skill library, disposable mailboxes + OTP extraction, findings engine.
+Features: integrated editor + multi-shell terminal + instrumented browser, Burp-style proxy workbench with a fail-closed scope gate, an AI agent with a skill library, disposable mailboxes with OTP extraction, and a findings engine.
 
-**Rofixa** — Construction finishing cost estimator & contractor marketplace (Egypt / MENA)  
-Frontend live at [rofixa.vercel.app](https://rofixa.vercel.app)
+**Rofixa** — Construction finishing cost estimator & contractor marketplace for Egypt/MENA  
+Live at [rofixa.vercel.app](https://rofixa.vercel.app)
 
-Other: XSS scanner (mitmproxy + LLM classification), ASM / bug-bounty recon pipelines.
+**Other** — XSS scanner (mitmproxy + LLM-based classification), attack-surface mapping / bug-bounty recon pipelines.
 
 ---
 
 ## Skills
 
 **Security**  
-Web & API pentesting · Authentication / session testing · Access control (IDOR, BOLA, RBAC) · Business logic · Recon (subdomain, JS endpoints, OSINT) · Vulnerability research in open-source packages
+Web & API pentesting · Authentication/session testing · Access control (IDOR, BOLA, RBAC) · Business logic · Recon (subdomain enumeration, JS endpoint discovery, OSINT) · Vulnerability research in open-source packages
 
 **Tools**  
 Burp Suite · Nmap · Nuclei · Subfinder · Amass · httpx · Waymore · Gospider · LinkFinder · Shodan · Censys
@@ -90,13 +98,13 @@ Python · Bash · C++ · Java · JavaScript · SQL · Linux (Kali / Ubuntu / WSL
 
 ## Learning
 
-| Track | Status |
-|-------|--------|
+| Track | Progress |
+|-------|----------|
 | PortSwigger Web Security Academy | In progress |
 | TryHackMe / Hack The Box | In progress |
 | AWS Cloud Practitioner (CLF-C02) | Studying |
-| Google Cybersecurity Certificate | Course 1/9 (paused) |
-| OSCP syllabus | Theory only |
+| Google Cybersecurity Certificate | 1/9 courses complete |
+| OSCP syllabus | Reviewing curriculum |
 
 ---
 
