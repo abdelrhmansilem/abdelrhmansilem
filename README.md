@@ -55,9 +55,9 @@ Focus areas:
 - Access control (IDOR / BOLA, privilege escalation)
 - Business logic
 - API & GraphQL misconfigurations
-- Supply-chain / open-source package research
+- Supply-chain and open-source package research
 
-I also perform private / coordinated disclosures. Selected public write-ups are available on [Medium](https://medium.com/@abdelrhmansleem998).
+In addition to platform reports, a large portion of the work is private coordinated disclosure (email / direct to maintainers and GitHub Security Advisories). This includes issues ranging from authorization bypasses and SSRF to client-side DoS, command injection, and parser flaws across web applications and npm packages. Several reports have been accepted or resolved; the majority of current activity remains under private review.
 
 ---
 
