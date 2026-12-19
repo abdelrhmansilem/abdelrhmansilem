@@ -42,15 +42,16 @@ I focus on offensive web and API security — attack-surface mapping, JavaScript
 ---
 
 ## Security Research
-
-Public, credited findings in open-source packages.
-
-| Package | Vulnerability | Severity | Status | Links |
-|---------|---------------|----------|--------|-------|
-| [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit)<br>(via `mailparser`) | Silent truncation of non-multipart MIME parts/attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** (5.4.32 / mailparser 3.15.6)<br>GHSA published, credited as reporter | [Advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6) · [Write-up](https://medium.com/@abdelrhmansleem998/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
-| [`read-excel-file`](https://www.npmjs.com/package/read-excel-file) | Unbounded allocation via crafted row numbers in XLSX → Node.js process crash (DoS) | High | Closed as duplicate · CVE requested | [Write-up](https://medium.com/@abdelrhmansleem998/from-a-1-9-kb-xlsx-file-to-a-crashed-node-js-f6ecbf0811ff) |
-
-Additional reports are in progress through GitHub Security Advisories and direct maintainer disclosure; details are shared publicly only once a fix is released or the advisory is published, in line with responsible disclosure.
+ 
+Credited findings in open-source packages, reported through coordinated disclosure (GitHub Security Advisories / direct to maintainers).
+ 
+| Package | Vulnerability | Severity | Outcome |
+|---|---|---|---|
+| [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit) (via `mailparser`) | Silent truncation of non-multipart MIME parts/attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** in 5.4.32 / mailparser 3.15.6 — [advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6), [write-up](https://medium.com/@abdelrhmansleem998/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
+| `@frontmcp/sdk` | Transparent-mode audience derived from the request `Host` header | Medium | **Accepted** by the maintainer (GHSA pending publication) |
+| [`read-excel-file`](https://www.npmjs.com/package/read-excel-file) | Unbounded allocation via crafted row numbers in XLSX → Node.js process crash (DoS) | High | Closed as duplicate (pre-existing report) · CVE requested |
+ 
+A dozen-plus other GitHub Security Advisories and private maintainer disclosures (authorization bypasses, SSRF, client-side ReDoS, command injection, path traversal) are currently under maintainer review — shared publicly once fixed or published.
 
 ---
 
@@ -85,14 +86,15 @@ Live at [rofixa.vercel.app](https://rofixa.vercel.app)
 
 ## Skills
 
-**Security**  
-Web & API pentesting · Authentication/session testing · Access control (IDOR, BOLA, RBAC) · Business logic · Recon (subdomain enumeration, JS endpoint discovery, OSINT) · Vulnerability research in open-source packages
-
-**Tools**  
-Burp Suite · Nmap · Nuclei · Subfinder · Amass · httpx · Waymore · Gospider · LinkFinder · Shodan · Censys
-
-**Languages & Systems**  
-Python · Bash · C++ · Java · JavaScript · SQL · Linux (Kali / Ubuntu / WSL) · AWS basics
+**Security** — Web & API pentesting (REST/GraphQL) · Authentication & session testing · Access control (IDOR/BOLA, RBAC, privilege escalation) · Business logic & race conditions · Recon (subdomain/JS endpoint discovery, fingerprinting, OSINT)
+ 
+**Tools** — Burp Suite · Nmap · Nuclei · Subfinder · Amass · httpx · Waymore · Gospider · LinkFinder · Shodan · Censys
+ 
+**Programming & Systems** — Python · Bash · C++ · Java · JavaScript · SQL · Linux (Kali/Ubuntu/WSL) · AWS EC2 basics · networking fundamentals
+ 
+**Also exploring** — Node.js/Express · Active Directory · malware analysis basics
+ 
+**Vulnerability classes:** XSS, SQLi, XXE, SSTI, command injection, CSRF, IDOR/BOLA, SSRF, LFI, file upload, CORS, open redirect, API misconfiguration, business logic flaws
 
 ---
 
