@@ -48,7 +48,7 @@ Credited findings in open-source packages, reported through coordinated disclosu
 | Package | Vulnerability | Severity | Outcome |
 |---|---|---|---|
 | [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit) (via `mailparser`) | Silent truncation of non-multipart MIME parts/attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** in 5.4.32 / mailparser 3.15.6 — [advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6), [write-up](https://medium.com/@0x_s1lem/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
-| `@frontmcp/sdk` | Transparent-mode audience derived from the request `Host` header | Medium | **Accepted** by the maintainer (GHSA pending publication) |
+| [`@frontmcp/sdk`](https://github.com/agentfront/frontmcp) | Token minted for one service accepted by another when request `Host` names the first (transparent-mode audience derived from attacker-controlled Host) | Medium | **Fixed** in 1.13.0 — [advisory](https://github.com/agentfront/frontmcp/security/advisories/GHSA-vcv8-59gp-hwv6) |
 | [`read-excel-file`](https://www.npmjs.com/package/read-excel-file) | Unbounded allocation via crafted row numbers in XLSX → Node.js process crash (DoS) | High | Closed as duplicate (pre-existing report) · CVE requested |
  
 A dozen-plus other GitHub Security Advisories and private maintainer disclosures (authorization bypasses, SSRF, client-side ReDoS, command injection, path traversal) are currently under maintainer review — shared publicly once fixed or published.
