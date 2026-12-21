@@ -47,7 +47,7 @@ Credited findings in open-source packages, reported through coordinated disclosu
  
 | Package | Vulnerability | Severity | Outcome |
 |---|---|---|---|
-| [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit) (via `mailparser`) | Silent truncation of non-multipart MIME parts/attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** in 5.4.32 / mailparser 3.15.6 — [advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6), [write-up](https://medium.com/@abdelrhmansleem998/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
+| [`@zone-eu/mailsplit`](https://github.com/zone-eu/mailsplit) (via `mailparser`) | Silent truncation of non-multipart MIME parts/attachments when a `boundary` parameter is present | Medium · CVSS 5.3 | **Fixed** in 5.4.32 / mailparser 3.15.6 — [advisory](https://github.com/zone-eu/mailsplit/security/advisories/GHSA-pggg-4f59-cwj6), [write-up](https://medium.com/@0x_s1lem/hiding-half-an-attachment-from-the-scanner-silent-mime-part-truncation-in-zone-eu-mailsplit-57bc0d356585) |
 | `@frontmcp/sdk` | Transparent-mode audience derived from the request `Host` header | Medium | **Accepted** by the maintainer (GHSA pending publication) |
 | [`read-excel-file`](https://www.npmjs.com/package/read-excel-file) | Unbounded allocation via crafted row numbers in XLSX → Node.js process crash (DoS) | High | Closed as duplicate (pre-existing report) · CVE requested |
  
