@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://abdelrhmansalim.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-virusboda-2ea44f?style=flat-square" /></a>
+  <a href="https://abdelrhmansalim.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0x__s1lem-2ea44f?style=flat-square" /></a>
   <a href="https://hackerone.com/0x_s1lem"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-0x__s1lem-1f2a23?style=flat-square" /></a>
   <a href="https://bugcrowd.com/h/0x_s1lem"><img alt="Bugcrowd" src="https://img.shields.io/badge/Bugcrowd-0x__s1lem-f36c22?style=flat-square" /></a>
   <a href="https://medium.com/@0x_s1lem"><img alt="Medium" src="https://img.shields.io/badge/Medium-0x__s1lem-000000?style=flat-square" /></a>
@@ -31,7 +31,7 @@
 
 Second-year Computer Science student at Suez Canal University (Faculty of Computers and Information), with a competitive-programming background (ICPC).
 
-I focus on offensive web and API security — attack-surface mapping, JavaScript analysis, authentication/authorization testing, and business-logic flaws — and on vulnerability research in open-source packages, reported through coordinated disclosure (GitHub Security Advisories, maintainer email) and public bug bounty programs under the handle **virusboda**. I also build tooling that uses AI agents to automate the repetitive parts of recon and triage.
+I focus on offensive web and API security — attack-surface mapping, JavaScript analysis, authentication/authorization testing, and business-logic flaws — and on vulnerability research in open-source packages, reported through coordinated disclosure (GitHub Security Advisories, maintainer email) and public bug bounty programs under the handle **0x_s1lem**. I also build tooling that uses AI agents to automate the repetitive parts of recon and triage.
 
 ### At a glance
 
@@ -57,7 +57,7 @@ A dozen-plus other GitHub Security Advisories and private maintainer disclosures
 
 ## Bug Bounty
 
-Active hunter on **HackerOne** and **Bugcrowd** (`virusboda`).
+Active hunter on **HackerOne** and **Bugcrowd** (`0x_s1lem`).
 
 **Focus areas**
 - Authentication & session management
