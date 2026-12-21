@@ -14,6 +14,8 @@
   <a href="https://hackerone.com/0x_s1lem"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-0x__s1lem-1f2a23?style=flat-square" /></a>
   <a href="https://bugcrowd.com/h/0x_s1lem"><img alt="Bugcrowd" src="https://img.shields.io/badge/Bugcrowd-0x__s1lem-f36c22?style=flat-square" /></a>
   <a href="https://medium.com/@0x_s1lem"><img alt="Medium" src="https://img.shields.io/badge/Medium-0x__s1lem-000000?style=flat-square" /></a>
+  <a href="https://profile.hackthebox.com/profile/019c3453-b8f9-73c8-8562-405e69c00f04"><img alt="HackTheBox" src="https://img.shields.io/badge/HackTheBox-0x__s1lem-9fef00?style=flat-square" /></a>
+  <a href="https://tryhackme.com/p/virusX"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-virusX-000000?style=flat-square" /></a>
 </p>
 
 <p align="center">
@@ -22,7 +24,9 @@
   <a href="https://bugcrowd.com/h/0x_s1lem">Bugcrowd</a> ·
   <a href="https://www.linkedin.com/in/abdelrhman-silem-61050a384/">LinkedIn</a> ·
   <a href="https://x.com/0x_s1lem">X</a> ·
-  <a href="https://medium.com/@0x_s1lem">Medium</a>
+  <a href="https://medium.com/@0x_s1lem">Medium</a> ·
+  <a href="https://profile.hackthebox.com/profile/019c3453-b8f9-73c8-8562-405e69c00f04">HackTheBox</a> ·
+  <a href="https://tryhackme.com/p/virusX">TryHackMe</a>
 </p>
 
 ---
@@ -123,4 +127,6 @@ Live at [rofixa.vercel.app](https://rofixa.vercel.app)
 - Portfolio → [abdelrhmansalim.vercel.app](https://abdelrhmansalim.vercel.app)  
 - LinkedIn → [abdelrhman-silem](https://www.linkedin.com/in/abdelrhman-silem-61050a384/)  
 - X → [@0x_s1lem](https://x.com/0x_s1lem)  
-- Medium → [@0x_s1lem](https://medium.com/@0x_s1lem)
+- Medium → [@0x_s1lem](https://medium.com/@0x_s1lem)  
+- HackTheBox → [0x_s1lem](https://profile.hackthebox.com/profile/019c3453-b8f9-73c8-8562-405e69c00f04)  
+- TryHackMe → [virusX](https://tryhackme.com/p/virusX)
