@@ -24,7 +24,7 @@
   <a href="https://x.com/0x_s1lem">X</a> ·
   <a href="https://medium.com/@0x_s1lem">Medium</a> ·
   <a href="https://profile.hackthebox.com/profile/019c3453-b8f9-73c8-8562-405e69c00f04">HackTheBox</a> ·
-  <a href="https://tryhackme.com/p/virusX">TryHackMe</a>
+  <a href="https://tryhackme.com/p/s1lem">TryHackMe</a>
 </p>
 
 ---
@@ -127,4 +127,4 @@ Live at [rofixa.vercel.app](https://rofixa.vercel.app)
 - X → [@0x_s1lem](https://x.com/0x_s1lem)  
 - Medium → [@0x_s1lem](https://medium.com/@0x_s1lem)  
 - HackTheBox → [0x_s1lem](https://profile.hackthebox.com/profile/019c3453-b8f9-73c8-8562-405e69c00f04)  
-- TryHackMe → [virusX](https://tryhackme.com/p/virusX)
+- TryHackMe → [s1lem](https://tryhackme.com/p/s1lem)
