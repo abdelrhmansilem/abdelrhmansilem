@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Offensive Security Researcher · Web & API Security · Bug Bounty Hunter</strong><br>
-  Computer Science Student · Egypt · <code>virusboda</code>
+  Computer Science Student · Egypt · <code>0x_s1lem</code>
 </p>
 
 <p align="center">
