@@ -14,8 +14,6 @@
   <a href="https://hackerone.com/0x_s1lem"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-0x__s1lem-1f2a23?style=flat-square" /></a>
   <a href="https://bugcrowd.com/h/0x_s1lem"><img alt="Bugcrowd" src="https://img.shields.io/badge/Bugcrowd-0x__s1lem-f36c22?style=flat-square" /></a>
   <a href="https://medium.com/@0x_s1lem"><img alt="Medium" src="https://img.shields.io/badge/Medium-0x__s1lem-000000?style=flat-square" /></a>
-  <a href="https://profile.hackthebox.com/profile/019c3453-b8f9-73c8-8562-405e69c00f04"><img alt="HackTheBox" src="https://img.shields.io/badge/HackTheBox-0x__s1lem-9fef00?style=flat-square" /></a>
-  <a href="https://tryhackme.com/p/virusX"><img alt="TryHackMe" src="https://img.shields.io/badge/TryHackMe-virusX-000000?style=flat-square" /></a>
 </p>
 
 <p align="center">
