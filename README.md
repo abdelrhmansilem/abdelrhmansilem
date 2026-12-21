@@ -11,9 +11,9 @@
 
 <p align="center">
   <a href="https://abdelrhmansalim.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-virusboda-2ea44f?style=flat-square" /></a>
-  <a href="https://hackerone.com/0x_s1lem"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-virusboda-1f2a23?style=flat-square" /></a>
-  <a href="https://bugcrowd.com/h/0x_s1lem"><img alt="Bugcrowd" src="https://img.shields.io/badge/Bugcrowd-virusboda-f36c22?style=flat-square" /></a>
-  <a href="https://medium.com/@0x_s1lem"><img alt="Medium" src="https://img.shields.io/badge/Medium-@abdelrhmansleem998-000000?style=flat-square" /></a>
+  <a href="https://hackerone.com/0x_s1lem"><img alt="HackerOne" src="https://img.shields.io/badge/HackerOne-0x__s1lem-1f2a23?style=flat-square" /></a>
+  <a href="https://bugcrowd.com/h/0x_s1lem"><img alt="Bugcrowd" src="https://img.shields.io/badge/Bugcrowd-0x__s1lem-f36c22?style=flat-square" /></a>
+  <a href="https://medium.com/@0x_s1lem"><img alt="Medium" src="https://img.shields.io/badge/Medium-0x__s1lem-000000?style=flat-square" /></a>
 </p>
 
 <p align="center">
@@ -122,5 +122,5 @@ Live at [rofixa.vercel.app](https://rofixa.vercel.app)
 
 - Portfolio → [abdelrhmansalim.vercel.app](https://abdelrhmansalim.vercel.app)  
 - LinkedIn → [abdelrhman-silem](https://www.linkedin.com/in/abdelrhman-silem-61050a384/)  
-- X → [@SilemAbdelrhman](https://x.com/0x_s1lem)  
-- Medium → [@abdelrhmansleem998](https://medium.com/@0x_s1lem)
+- X → [@0x_s1lem](https://x.com/0x_s1lem)  
+- Medium → [@0x_s1lem](https://medium.com/@0x_s1lem)
