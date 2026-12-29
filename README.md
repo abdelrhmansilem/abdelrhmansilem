@@ -40,13 +40,7 @@ I focus on offensive web and API security — attack-surface mapping, JavaScript
 - **40+** vulnerability reports tracked across HackerOne, Bugcrowd, GitHub Security Advisories, and private/email disclosure
 - Multiple GitHub Security Advisories submitted — including one published and fixed (credited) and one accepted by the maintainer
 - Active hunter on HackerOne and Bugcrowd; ongoing private coordinated disclosure to open-source maintainers
-
----
-
-## Experience
-
-**Cybersecurity Intern — Dameg (دامج)**  
-Contributed a detailed analytical report that informed the platform’s cybersecurity strategy and resilience roadmap. Collaborated with the engineering team to integrate proactive framework enhancements based on the findings.
+- Cybersecurity intern at **Dameg** — delivered analytical report that informed platform security strategy and framework enhancements
 
 ---
 
