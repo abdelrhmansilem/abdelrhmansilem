@@ -43,6 +43,13 @@ I focus on offensive web and API security — attack-surface mapping, JavaScript
 
 ---
 
+## Experience
+
+**Cybersecurity Intern — Dameg (دامج)**  
+Contributed a detailed analytical report that informed the platform’s cybersecurity strategy and resilience roadmap. Collaborated with the engineering team to integrate proactive framework enhancements based on the findings.
+
+---
+
 ## Security Research
  
 Credited findings in open-source packages, reported through coordinated disclosure (GitHub Security Advisories / direct to maintainers).
